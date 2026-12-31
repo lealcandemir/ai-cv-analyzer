@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+*.pem
+*.log
+.DS_Store
+public/pdf.worker.min.mjs
